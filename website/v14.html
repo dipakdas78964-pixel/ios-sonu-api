@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IOS SONU FF VIP</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    background:#000;
+    font-family:Arial;
+    color:white;
+}
+
+.container{
+    max-width:420px;
+    margin:auto;
+    padding:20px;
+}
+
+.logo{
+    text-align:center;
+    font-size:32px;
+    font-weight:bold;
+    color:#00ff99;
+    margin-top:20px;
+    text-shadow:0 0 15px #00ff99;
+}
+
+.card{
+    background:#111;
+    border-radius:20px;
+    padding:20px;
+    margin-top:25px;
+    box-shadow:0 0 20px rgba(0,255,153,0.4);
+    border:1px solid #00ff99;
+}
+
+.title{
+    font-size:28px;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#222;
+    color:white;
+    font-size:16px;
+    margin-top:10px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#00cc66;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.vip-btn{
+    background:#1c1c1c;
+    border:1px solid #00ff99;
+}
+
+.status{
+    text-align:center;
+    margin-top:15px;
+    font-size:20px;
+    color:#00ff99;
+}
+
+.telegram{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin-top:25px;
+    background:#0088cc;
+    padding:14px;
+    border-radius:15px;
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.telegram img{
+    width:28px;
+    height:28px;
+}
+
+.owner{
+    text-align:center;
+    margin-top:25px;
+    color:#aaa;
+    font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">
+🔥 IOS SONU FF VIP 🔥
+</div>
+
+<div class="card">
+
+<div class="title">
+🔑 Premium Key Login
+</div>
+
+<input type="text" id="key" placeholder="Enter Premium Key">
+
+<button onclick="checkKey()">
+LOGIN VIP PANEL
+</button>
+
+<div class="status" id="status"></div>
+
+</div>
+
+<div class="card" id="vipPanel" style="display:none;">
+
+<div class="title">
+👑 VIP FEATURES
+</div>
+
+<button class="vip-btn">📡 ANTINA VIP</button>
+
+<button class="vip-btn">🎯 AIMLOCK VIP</button>
+
+<button class="vip-btn">🔥 HEADSHOT VIP</button>
+
+<button class="vip-btn">🚀 BOOST VIP</button>
+
+<button class="vip-btn">🛡 PREMIUM DNS</button>
+
+<button class="vip-btn">⚡ IOS CONFIG VIP</button>
+
+</div>
+
+<a class="telegram" href="https://t.me/+3kZ0sxFfDZAwODM1">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg">
+
+JOIN TELEGRAM
+
+</a>
+
+<div class="owner">
+Owner: @SONUSELLOR11
+</div>
+
+</div>
+
+<script>
+
+async function checkKey(){
+
+    let key = document.getElementById("key").value;
+
+    let status = document.getElementById("status");
+
+    status.innerHTML = "⏳ Checking Key...";
+
+    try{
+
+        let response = await fetch(
+            "YOUR_RENDER_LINK/check?key=" + key + "&device=web"
+        );
+
+        let text = await response.text();
+
+        if(text == "VALID"){
+
+            status.innerHTML = "✅ VIP ACCESS GRANTED";
+
+            document.getElementById("vipPanel").style.display = "block";
+
+        }else{
+
+            status.innerHTML = "❌ " + text;
+
+        }
+
+    }catch(e){
+
+        status.innerHTML = "❌ SERVER ERROR";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

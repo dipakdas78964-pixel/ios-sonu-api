@@ -1,0 +1,18 @@
+{
+    "IOS-SONU-FF-SEBG-ALGE": {
+        "created": "2026-05-10 21:55:48.161798",
+        "expiry": "2026-05-10 22:55:48.161798",
+        "status": "active",
+        "device_limit": "1 DEVICE",
+        "used_devices": []
+    },
+    "IOS-SONU-FF-FIFF-IVFE": {
+        "created": "2026-05-10 22:35:53.963539",
+        "expiry": "2026-05-11 22:35:53.963539",
+        "status": "active",
+        "device_limit": "1 DEVICE",
+        "used_devices": [
+            "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Mobile Safari/537.36"
+        ]
+    }
+}
